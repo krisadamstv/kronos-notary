@@ -1,6 +1,6 @@
 {
   "clock_synced": true,
-  "head_hash": "3eb9b00a16b9fd14f551c3e78cdc4a7149f3beee4b729b8bf7786e9702f81845",
-  "sealed_at": "2026-12-04T06:42:03Z",
-  "seq": 10000
+  "head_hash": "7f2ab78ae7c5fe2c1e99c8d1f71c7f71bdc5b224b4e70e37bc792a21d5b884ac",
+  "sealed_at": "2026-12-04T07:00:00Z",
+  "seq": 10001
 }
